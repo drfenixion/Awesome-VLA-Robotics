@@ -112,6 +112,9 @@ https://say-can.github.io/
 1. https://github.com/rerun-io/pi0-lerobot
 
 ## Navigation
+1. https://github.com/lightorigins/LightNav-0.5
+https://www.lightorigins.com/en/blog/lightnav-0.5
+
 1. https://github.com/SpatialVLA/SpatialVLA
 https://spatialvla.github.io/
 
